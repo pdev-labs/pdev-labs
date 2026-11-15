@@ -2,6 +2,8 @@
 
 16-year-old open-source systems developer. I build small, dependable tools — Linux on Android, ESP32 firmware, and Python utilities — documented, tested, and maintained.
 
+> **Note:** my only dev machine (Dell Latitude E5440, 2014) died in November 2026. I am working from a phone in the meantime — [the case file](https://pdev-labs.github.io/hardware-appeal/) has the details.
+
 - 🔭 Currently hardening the Linux-For-Android boot manager and shipping FluxMedia updates
 - 🤝 Open to open-source collaborations and internships
 - 📦 20+ public repositories, each with a README and reproducible setup
