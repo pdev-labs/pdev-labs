@@ -2,6 +2,8 @@
 
 16-year-old open-source systems developer. I build small, dependable tools — Linux on Android, ESP32 firmware, and Python utilities — documented, tested, and maintained.
 
+Flagship: [Linux-For-Android](https://docs.pdevlabs.me/linux-for-android), a no-root Linux desktop for Android through Termux. Every public project has a tested guide at [docs.pdevlabs.me](https://docs.pdevlabs.me).
+
 > **Note:** my only dev machine (Dell Latitude E5440, 2014) died in November 2026. I am working from a phone in the meantime — [the case file](https://pdev-labs.github.io/hardware-appeal/) has the details.
 
 - 🔭 Currently hardening the Linux-For-Android boot manager and shipping FluxMedia updates
@@ -19,7 +21,21 @@
 
 <a href="https://github.com/pdev-labs/FluxMedia"><img src="https://github-readme-stats.shion.dev/api/pin/?username=pdev-labs&theme=dark&hide_border=true&repo=FluxMedia" width="49%" alt="FluxMedia" /></a> <a href="https://github.com/pdev-labs/NanoNAS-S3"><img src="https://github-readme-stats.shion.dev/api/pin/?username=pdev-labs&theme=dark&hide_border=true&repo=NanoNAS-S3" width="49%" alt="NanoNAS-S3" /></a>
 
-[Install guides for all four →](https://docs.pdevlabs.me) · [All repos →](https://github.com/pdev-labs?tab=repositories)
+[All project guides →](https://docs.pdevlabs.me) · [All repos →](https://github.com/pdev-labs?tab=repositories)
+
+## 📚 Project guides
+
+| Project | Guide | What it does |
+| --- | --- | --- |
+| **Linux-For-Android** | [Install guide](https://docs.pdevlabs.me/linux-for-android) | A real Linux desktop on Android through Termux, no root. |
+| **Lazy-ESP32** | [Guide](https://docs.pdevlabs.me/lazy-esp32) | Zero-config ESP32 compile, flash, partition, and serial toolkit. |
+| **FluxMedia** | [Guide](https://docs.pdevlabs.me/fluxmedia) | PyPI package for LAN media sharing and playback. |
+| **NanoNAS-S3** | [Guide](https://docs.pdevlabs.me/nanonas-s3) | ESP32-S3 NAS with a Material web UI. |
+| **linux-on-esp32** | [Guide](https://docs.pdevlabs.me/linux-on-esp32) | NOMMU Linux on the ESP32-S3. |
+| **needle-2-esp32** | [Guide](https://docs.pdevlabs.me/needle-2-esp32) | On-device LLM tool calling on an ESP32-S3. |
+| **controller** | [Guide](https://docs.pdevlabs.me/controller) | Turn an Android phone into a gamepad or trackpad over Wi-Fi. |
+| **StepSnap** | [Guide](https://docs.pdevlabs.me/stepsnap) | Background screenshot recorder for Linux. |
+| **lfa-mobile-testers** | [Guide](https://docs.pdevlabs.me/lfa-mobile-testers) | AI testers that install LFA on Android emulators. |
 
 ## 🛠️ Tech stack
 
