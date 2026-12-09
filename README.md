@@ -2,7 +2,7 @@
 
 16-year-old open-source systems developer. I build small, dependable tools — Linux on Android, ESP32 firmware, and Python utilities — documented, tested, and maintained.
 
-Flagship: [Linux-For-Android](https://docs.pdevlabs.me/linux-for-android), a no-root Linux desktop for Android through Termux. Every public project has a tested guide at [docs.pdevlabs.me](https://docs.pdevlabs.me).
+Flagship: [Linux-For-Android](https://docs.pdevlabs.me/linux-for-android), a no-root Linux desktop for Android through Termux. Guides for the main projects live at [docs.pdevlabs.me](https://docs.pdevlabs.me).
 
 > **Note:** my only dev machine (Dell Latitude E5440, 2014) died in November 2026. I am working from a phone in the meantime — [the case file](https://pdev-labs.github.io/hardware-appeal/) has the details.
 
