@@ -8,7 +8,7 @@ Flagship: [Linux-For-Android](https://docs.pdevlabs.me/linux-for-android), a no-
 
 - 🔭 Currently hardening the Linux-For-Android boot manager and shipping FluxMedia updates
 - 🤝 Open to open-source collaborations and internships
-- 📦 20+ public repositories, each with a README and reproducible setup
+- 📦 30+ public repositories, each with a README and reproducible setup
 - 💬 Fastest contact: a GitHub issue (replies within 48 hours)
 
 ## 🌐 Socials
