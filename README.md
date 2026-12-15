@@ -2,7 +2,7 @@
 
 # pdev-labs
 
-**Linux and embedded developer.** Linux on Android, ESP32 firmware, and Python CLIs.
+Linux and embedded developer. I run Linux on Android, write ESP32 firmware, and build Python CLIs.
 
 [Portfolio](https://www.pdevlabs.me) · [Docs](https://docs.pdevlabs.me) · [Email](mailto:pdev.labs@gmail.com)
 
@@ -13,7 +13,7 @@
 ## Linux for Android
 
 A real Linux desktop on an Android phone through Termux: Ubuntu, Debian, Kali,
-Arch, Fedora, openSUSE, Void, or Alpine. No root, no custom ROM, no PC.
+Arch, Fedora, openSUSE, Void, or Alpine, with no root, no custom ROM, and no PC.
 
 ```bash
 # In Termux (install it from F-Droid, not the Play Store build)
@@ -22,13 +22,13 @@ git clone --depth 1 --branch v1.7.1 https://github.com/pdev-labs/Linux-For-Andro
 cd Linux-For-Android && ./install_linux.sh
 ```
 
-`30 releases` · `8 distributions` · `Android 5.1 to 16` · `GPL-3.0`
+30 releases, 8 distributions, Android 5.1 to 16, GPL-3.0.
 
 [Install guide](https://docs.pdevlabs.me/linux-for-android) · [Source](https://github.com/pdev-labs/Linux-For-Android)
 
-What does not work yet is tracked in
+The parts that still fail are listed in
 [issues.md](https://github.com/pdev-labs/Linux-For-Android/blob/main/issues.md):
-54 findings, 38 fixed, 5 deliberately deferred.
+54 findings, 38 fixed, 5 deferred.
 
 ## More projects
 
@@ -44,9 +44,10 @@ What does not work yet is tracked in
 
 ## What I work on
 
-- **Linux on Android** — real Linux userspaces on phones and tablets through Termux and proot-distro, no root.
-- **Embedded** — ESP32-S3 firmware, from network storage to an on-device Linux environment.
-- **Tooling** — Python CLIs that wrap the awkward parts of a toolchain.
+Most of my work is Linux on Android: real Linux userspaces on phones and tablets
+through Termux and proot-distro, without root. I also write ESP32-S3 firmware,
+from network storage to a Linux environment running on the chip, and Python CLIs
+that wrap the awkward parts of a toolchain.
 
 ## Toolkit
 
@@ -55,8 +56,8 @@ ESP32-S3 · Arduino · GitHub Actions · PyPI packaging
 
 ## Contact
 
-Fastest route is a GitHub issue on the repo in question; I reply within 48 hours.
-Email works too: [pdev.labs@gmail.com](mailto:pdev.labs@gmail.com).
+Open an issue on the repo and I will usually answer within 48 hours. Email works
+too: [pdev.labs@gmail.com](mailto:pdev.labs@gmail.com).
 
-<sub>Building from a phone while I replace my dead laptop —
-<a href="https://pdev-labs.github.io/hardware-appeal/">details</a>.</sub>
+<sub>Building from a phone while I replace my dead laptop.
+<a href="https://pdev-labs.github.io/hardware-appeal/">Details</a>.</sub>
