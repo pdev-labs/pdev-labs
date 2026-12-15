@@ -1,47 +1,62 @@
+<div align="center">
+
 # pdev-labs
 
-16-year-old open-source systems developer. I build small, dependable tools — Linux on Android, ESP32 firmware, and Python utilities — documented, tested, and maintained.
+**Linux and embedded developer.** Linux on Android, ESP32 firmware, and Python CLIs.
 
-Flagship: [Linux-For-Android](https://docs.pdevlabs.me/linux-for-android), a no-root Linux desktop for Android through Termux. Guides for the main projects live at [docs.pdevlabs.me](https://docs.pdevlabs.me).
+[Portfolio](https://www.pdevlabs.me) · [Docs](https://docs.pdevlabs.me) · [Email](mailto:pdev.labs@gmail.com)
 
-> **Note:** my only dev machine (Dell Latitude E5440, 2014) died in November 2026. I am working from a phone in the meantime — [the case file](https://pdev-labs.github.io/hardware-appeal/) has the details.
+</div>
 
-- 🔭 Currently hardening the Linux-For-Android boot manager and shipping FluxMedia updates
-- 🤝 Open to open-source collaborations and internships
-- 📦 30+ public repositories, each with a README and reproducible setup
-- 💬 Fastest contact: a GitHub issue (replies within 48 hours)
+---
 
-## 🌐 Socials
+## Linux for Android
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pdevlabs.me-3B2DFF?logo=google-chrome&logoColor=white)](https://www.pdevlabs.me) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pdev.labs@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pdev_labs) [![Docs](https://img.shields.io/badge/Docs-pdevlabs.me-1f2328?logo=gitbook&logoColor=white)](https://docs.pdevlabs.me)
+A real Linux desktop on an Android phone through Termux: Ubuntu, Debian, Kali,
+Arch, Fedora, openSUSE, Void, or Alpine. No root, no custom ROM, no PC.
 
-## 🚀 Featured projects
+```bash
+# In Termux (install it from F-Droid, not the Play Store build)
+pkg update -y && pkg install git -y
+git clone --depth 1 --branch v1.7.1 https://github.com/pdev-labs/Linux-For-Android.git
+cd Linux-For-Android && ./install_linux.sh
+```
 
-<a href="https://github.com/pdev-labs/Linux-For-Android"><img src="https://github-readme-stats.shion.dev/api/pin/?username=pdev-labs&theme=dark&hide_border=true&repo=Linux-For-Android" width="49%" alt="Linux-For-Android" /></a> <a href="https://github.com/pdev-labs/Lazy-ESP32"><img src="https://github-readme-stats.shion.dev/api/pin/?username=pdev-labs&theme=dark&hide_border=true&repo=Lazy-ESP32" width="49%" alt="Lazy-ESP32" /></a>
+`30 releases` · `8 distributions` · `Android 5.1 to 16` · `GPL-3.0`
 
-<a href="https://github.com/pdev-labs/FluxMedia"><img src="https://github-readme-stats.shion.dev/api/pin/?username=pdev-labs&theme=dark&hide_border=true&repo=FluxMedia" width="49%" alt="FluxMedia" /></a> <a href="https://github.com/pdev-labs/NanoNAS-S3"><img src="https://github-readme-stats.shion.dev/api/pin/?username=pdev-labs&theme=dark&hide_border=true&repo=NanoNAS-S3" width="49%" alt="NanoNAS-S3" /></a>
+[Install guide](https://docs.pdevlabs.me/linux-for-android) · [Source](https://github.com/pdev-labs/Linux-For-Android)
 
-[All project guides →](https://docs.pdevlabs.me) · [All repos →](https://github.com/pdev-labs?tab=repositories)
+What does not work yet is tracked in
+[issues.md](https://github.com/pdev-labs/Linux-For-Android/blob/main/issues.md):
+54 findings, 38 fixed, 5 deliberately deferred.
 
-## 📚 Project guides
+## More projects
 
-| Project | Guide | What it does |
+| Project | What it does | Guide |
 | --- | --- | --- |
-| **Linux-For-Android** | [Install guide](https://docs.pdevlabs.me/linux-for-android) | A real Linux desktop on Android through Termux, no root. |
-| **Lazy-ESP32** | [Guide](https://docs.pdevlabs.me/lazy-esp32) | Zero-config ESP32 compile, flash, partition, and serial toolkit. |
-| **FluxMedia** | [Guide](https://docs.pdevlabs.me/fluxmedia) | PyPI package for LAN media sharing and playback. |
-| **NanoNAS-S3** | [Guide](https://docs.pdevlabs.me/nanonas-s3) | ESP32-S3 NAS with a Material web UI. |
-| **linux-on-esp32** | [Guide](https://docs.pdevlabs.me/linux-on-esp32) | NOMMU Linux on the ESP32-S3. |
-| **needle-2-esp32** | [Guide](https://docs.pdevlabs.me/needle-2-esp32) | On-device LLM tool calling on an ESP32-S3. |
-| **controller** | [Guide](https://docs.pdevlabs.me/controller) | Turn an Android phone into a gamepad or trackpad over Wi-Fi. |
-| **StepSnap** | [Guide](https://docs.pdevlabs.me/stepsnap) | Background screenshot recorder for Linux. |
-| **lfa-mobile-testers** | [Guide](https://docs.pdevlabs.me/lfa-mobile-testers) | AI testers that install LFA on Android emulators. |
+| **[FluxMedia](https://github.com/pdev-labs/FluxMedia)** | LAN media sharing and playback. On PyPI, AUR, deb and rpm. | [Guide](https://docs.pdevlabs.me/fluxmedia) |
+| **[Lazy-ESP32](https://github.com/pdev-labs/Lazy-ESP32)** | Zero-config ESP32 compile, flash over USB or OTA, partitions, serial. | [Guide](https://docs.pdevlabs.me/lazy-esp32) |
+| **[NanoNAS-S3](https://github.com/pdev-labs/NanoNAS-S3)** | ESP32-S3 network storage with a Material web UI and chunked background copies. | [Guide](https://docs.pdevlabs.me/nanonas-s3) |
+| **[linux-on-esp32](https://github.com/pdev-labs/linux-on-esp32)** | A NOMMU Linux environment on the ESP32-S3, with Wi-Fi and I2C. | [Guide](https://docs.pdevlabs.me/linux-on-esp32) |
+| **[pocketdesk](https://github.com/pdev-labs/pocketdesk)** | Stream a Linux desktop to a phone and drive it remotely. Rust host, native Android client. | [Guide](https://docs.pdevlabs.me/pocketdesk) |
 
-## 🛠️ Tech stack
+[All project guides](https://docs.pdevlabs.me) · [All repositories](https://github.com/pdev-labs?tab=repositories)
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white) ![Bash](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+## What I work on
 
-## 📊 Stats
+- **Linux on Android** — real Linux userspaces on phones and tablets through Termux and proot-distro, no root.
+- **Embedded** — ESP32-S3 firmware, from network storage to an on-device Linux environment.
+- **Tooling** — Python CLIs that wrap the awkward parts of a toolchain.
 
-![](https://github-readme-stats.shion.dev/api?username=pdev-labs&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=pdev-labs&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+## Toolkit
+
+Python · C / C++ · Bash · Kotlin · Rust · Linux (proot, systemd, Wayland) ·
+ESP32-S3 · Arduino · GitHub Actions · PyPI packaging
+
+## Contact
+
+Fastest route is a GitHub issue on the repo in question; I reply within 48 hours.
+Email works too: [pdev.labs@gmail.com](mailto:pdev.labs@gmail.com).
+
+<sub>Building from a phone while I replace my dead laptop —
+<a href="https://pdev-labs.github.io/hardware-appeal/">details</a>.</sub>
